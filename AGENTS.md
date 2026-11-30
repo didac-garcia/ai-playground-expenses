@@ -63,3 +63,4 @@ Rules:
 - No duplicated logic: reuse domain helpers.
 - Accessibility: every control has an associated `<label>`; errors use `aria-invalid` + `aria-describedby`; everything works with the keyboard; keep visible focus styles and WCAG AA contrast.
 - CSS uses the custom properties defined in `:root` (light and dark themes); BEM-like class names.
+- Formatting is enforced by `.editorconfig` (UTF-8, 2-space indent, final newline) and `.gitattributes` (LF line endings in every text file, also on Windows). Do not commit CRLF.
