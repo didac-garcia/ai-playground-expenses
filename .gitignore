@@ -1,0 +1,19 @@
+# Operating system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Claude Code personal settings (shared settings in .claude/settings.json stay tracked)
+.claude/settings.local.json
+
+# Logs and temporary files
+*.log
+*.tmp

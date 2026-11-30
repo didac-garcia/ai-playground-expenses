@@ -46,3 +46,7 @@ AGENTS.md             Convenciones para quien trabaje en el proyecto (personas o
 ```
 
 Las convenciones técnicas (por qué no hay módulos ES, importes en céntimos, separación dominio/UI…) están en [AGENTS.md](AGENTS.md).
+
+## Licencia
+
+[MIT](LICENSE).
