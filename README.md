@@ -4,7 +4,7 @@ Aplicación web de gestión de gastos personales. Proyecto de práctica hecho co
 
 ## Para qué existe este repositorio
 
-Es un campo de pruebas para aprender a programar con IA sin miedo. La app es pequeña y fácil de entender a propósito: cada nueva funcionalidad es una excusa para practicar un flujo de trabajo con IA. Por ejemplo, planificar antes de programar, escribir los tests primero, depurar un error o revisar un cambio antes de integrarlo. Lo importante no es la funcionalidad, sino aprender a guiar a la IA, revisar lo que hace y decidir cuándo aceptar o corregir. Las reglas que la IA debe respetar están en [AGENTS.md](AGENTS.md).
+Este repositorio es un campo de pruebas para aprender a programar con IA. La app es deliberadamente pequeña, para que se entienda entera y el foco esté en el proceso, no en el producto: cada funcionalidad nueva sirve para practicar un flujo de trabajo distinto. Las normas que debe respetar la IA están en [AGENTS.md](AGENTS.md).
 
 ## Cómo abrir la app
 
