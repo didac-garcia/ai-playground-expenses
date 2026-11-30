@@ -2,6 +2,10 @@
 
 Aplicación web de gestión de gastos personales. Proyecto de práctica hecho con HTML, CSS y JavaScript vanilla: sin dependencias, sin servidor y funciona offline.
 
+## Para qué existe este repositorio
+
+Es un campo de pruebas para aprender a programar con IA sin miedo. La app es pequeña y fácil de entender a propósito: cada nueva funcionalidad es una excusa para practicar un flujo de trabajo con IA. Por ejemplo, planificar antes de programar, escribir los tests primero, depurar un error o revisar un cambio antes de integrarlo. Lo importante no es la funcionalidad, sino aprender a guiar a la IA, revisar lo que hace y decidir cuándo aceptar o corregir. Las reglas que la IA debe respetar están en [AGENTS.md](AGENTS.md).
+
 ## Cómo abrir la app
 
 1. Descarga o clona el repositorio.
@@ -20,6 +24,17 @@ Los datos se guardan en el `localStorage` del navegador, en la clave `gastos.v1`
 - Resumen con el total del mes seleccionado y el total por categoría.
 - Validación del formulario con mensajes por campo.
 - Diseño responsive, navegable con teclado y con modo oscuro automático.
+
+## Ideas para practicar
+
+- Añadir la funcionalidad de exportar los gastos en formato CSV.
+- Evaluar si debemos permitir que el usuario pueda registrar gastos en fechas futuras.
+- Añadir gráficos por categoría usando canvas, SVG o alguna idea similar.
+- Añadir la funcionalidad de crear gastos recurrentes.
+- Implementar un flujo de CI que impida mergear en la rama principal si los tests no pasan en verde.
+- Migrar a módulos ES con Vite y Node.
+- Presupuesto mensual por categoría con aviso al acercarse o pasarse del límite.
+- Comparar con el mes anterior: la variación en euros y en porcentaje del total y de cada categoría.
 
 ## Cómo ejecutar los tests
 
@@ -46,3 +61,7 @@ AGENTS.md             Convenciones para quien trabaje en el proyecto (personas o
 ```
 
 Las convenciones técnicas (por qué no hay módulos ES, importes en céntimos, separación dominio/UI…) están en [AGENTS.md](AGENTS.md).
+
+## Licencia
+
+[MIT](LICENSE).
