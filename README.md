@@ -2,6 +2,10 @@
 
 Aplicación web de gestión de gastos personales. Proyecto de práctica hecho con HTML, CSS y JavaScript vanilla: sin dependencias, sin servidor y funciona offline.
 
+## Para qué existe este repositorio
+
+Es un campo de pruebas para aprender a programar con IA sin miedo. La app es pequeña y fácil de entender a propósito: cada nueva funcionalidad es una excusa para practicar un flujo de trabajo con IA. Por ejemplo, planificar antes de programar, escribir los tests primero, depurar un error o revisar un cambio antes de integrarlo. Lo importante no es la funcionalidad, sino aprender a guiar a la IA, revisar lo que hace y decidir cuándo aceptar o corregir. Las reglas que la IA debe respetar están en [AGENTS.md](AGENTS.md).
+
 ## Cómo abrir la app
 
 1. Descarga o clona el repositorio.
