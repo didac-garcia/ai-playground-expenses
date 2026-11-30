@@ -25,6 +25,17 @@ Los datos se guardan en el `localStorage` del navegador, en la clave `gastos.v1`
 - Validación del formulario con mensajes por campo.
 - Diseño responsive, navegable con teclado y con modo oscuro automático.
 
+## Ideas para practicar
+
+- Añadir la funcionalidad de exportar los gastos en formato CSV.
+- Evaluar si debemos permitir que el usuario pueda registrar gastos en fechas futuras.
+- Añadir gráficos por categoría usando canvas, SVG o alguna idea similar.
+- Añadir la funcionalidad de crear gastos recurrentes.
+- Implementar un flujo de CI que impida mergear en la rama principal si los tests no pasan en verde.
+- Migrar a módulos ES con Vite y Node.
+- Presupuesto mensual por categoría con aviso al acercarse o pasarse del límite.
+- Comparar con el mes anterior: la variación en euros y en porcentaje del total y de cada categoría.
+
 ## Cómo ejecutar los tests
 
 Haz doble clic en `tests/tests.html`. Los tests se ejecutan al cargar la página y muestran:
