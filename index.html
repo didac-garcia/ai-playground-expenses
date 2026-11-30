@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Gestión sencilla de gastos personales." />
+    <title>Gastos</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+
+    <header class="app-header">
+      <div class="container app-header__inner">
+        <h1 class="app-title">Gastos</h1>
+        <button id="load-sample" type="button" class="button button--secondary">Cargar datos de ejemplo</button>
+      </div>
+    </header>
+
+    <main id="main" class="container layout">
+      <div class="layout__side">
+        <section class="card" aria-labelledby="form-title">
+          <h2 id="form-title" class="card__title">Nuevo gasto</h2>
+
+          <form id="expense-form" class="expense-form" novalidate>
+            <div class="field">
+              <label for="amount" class="field__label">Importe (€)</label>
+              <input
+                id="amount"
+                name="amount"
+                type="text"
+                inputmode="decimal"
+                autocomplete="off"
+                placeholder="0,00"
+                class="field__control"
+                aria-describedby="amount-hint amount-error"
+                required
+              />
+              <p id="amount-hint" class="field__hint">Usa coma o punto para los decimales.</p>
+              <p id="amount-error" class="field__error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="date" class="field__label">Fecha</label>
+              <input id="date" name="date" type="date" class="field__control" aria-describedby="date-error" required />
+              <p id="date-error" class="field__error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="category" class="field__label">Categoría</label>
+              <select id="category" name="category" class="field__control" aria-describedby="category-error" required>
+                <option value="">Selecciona una categoría</option>
+              </select>
+              <p id="category-error" class="field__error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="description" class="field__label">
+                Descripción <span class="field__optional">(opcional)</span>
+              </label>
+              <input
+                id="description"
+                name="description"
+                type="text"
+                autocomplete="off"
+                class="field__control"
+                aria-describedby="description-error"
+              />
+              <p id="description-error" class="field__error" hidden></p>
+            </div>
+
+            <div class="form-actions">
+              <button id="submit-button" type="submit" class="button button--primary">Añadir gasto</button>
+              <button id="cancel-edit" type="button" class="button button--ghost" hidden>Cancelar edición</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="card" aria-labelledby="summary-title">
+          <h2 id="summary-title" class="card__title">Resumen</h2>
+          <p id="summary-period" class="summary__period"></p>
+          <p class="summary__total">
+            <span class="visually-hidden">Total: </span><span id="summary-total"></span>
+          </p>
+          <h3 class="summary__subtitle">Por categoría</h3>
+          <ul id="category-totals" class="category-totals"></ul>
+          <p id="category-totals-empty" class="empty-state" hidden>Sin gastos en este periodo.</p>
+        </section>
+      </div>
+
+      <section class="card layout__main" aria-labelledby="list-title">
+        <div class="list-header">
+          <h2 id="list-title" class="card__title" tabindex="-1">Gastos</h2>
+          <div class="filters" role="group" aria-label="Filtros">
+            <div class="field field--inline">
+              <label for="filter-month" class="field__label">Mes</label>
+              <select id="filter-month" class="field__control"></select>
+            </div>
+            <div class="field field--inline">
+              <label for="filter-category" class="field__label">Categoría</label>
+              <select id="filter-category" class="field__control">
+                <option value="">Todas</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <p id="list-count" class="list-count"></p>
+        <p id="list-empty" class="empty-state" hidden></p>
+        <ul id="expense-list" class="expense-list"></ul>
+      </section>
+    </main>
+
+    <div id="status" class="toast" role="status" aria-live="polite"></div>
+
+    <dialog id="confirm-dialog" class="dialog" aria-labelledby="confirm-title" aria-describedby="confirm-message">
+      <div class="dialog__body">
+        <h2 id="confirm-title" class="dialog__title"></h2>
+        <p id="confirm-message" class="dialog__message"></p>
+        <div class="dialog__actions">
+          <button id="confirm-cancel" type="button" class="button button--ghost" autofocus>Cancelar</button>
+          <button id="confirm-accept" type="button" class="button button--danger"></button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Classic scripts (no ES modules) so the app works from file://. Order matters. -->
+    <script src="js/expenses.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
